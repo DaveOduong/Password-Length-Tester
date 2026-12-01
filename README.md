@@ -1,7 +1,8 @@
 # Password Strength Indicator
 
 ## Project Description
-The Password Strength Indicator is a simple web application developed using HTML, CSS, and JavaScript. It checks the length of a password as the user types and provides instant visual feedback by categorizing it as Weak, Medium, or Strong.
+The Password Strength Indicator is a simple web application developed using HTML, CSS, and JavaScript. It checks the length of the password as the user types and provides instant visual feedback by categorizing it as Weak, Medium, or Strong.
+
 <img width="403" height="338" alt="image" src="https://github.com/user-attachments/assets/08cef640-9a43-4663-bec7-ac2a77c8b000" />
 
 <img width="403" height="338" alt="image" src="https://github.com/user-attachments/assets/0bf3179d-4761-4fee-ade7-416fba18dfbf" />
